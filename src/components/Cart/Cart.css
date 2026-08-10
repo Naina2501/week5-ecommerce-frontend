@@ -1,0 +1,35 @@
+.cart-item {
+  min-width: 0;
+}
+
+.cart-product-info {
+  min-width: 0;
+}
+
+.cart-product-title {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.cart-summary {
+  min-width: 0;
+}
+
+.cart-summary-card {
+  min-width: 0;
+  overflow: hidden;
+}
+
+.cart-items-actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+@media (max-width: 620px) {
+  .cart-items-actions {
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 8px;
+  }
+}
